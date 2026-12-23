@@ -7,8 +7,8 @@ def split_nodes_delimiter(old_nodes: list[TextNode], delimiter: str, text_type: 
     for node in old_nodes:
         if node.text_type is TextType.TEXT:
             split_node = node.text.split(delimiter)
-            if len(split_node) > 1 and len(split_node)%2 == 0:
-                raise Exception("Invalid Markdown syntax")
+            #if len(split_node) > 1 and len(split_node)%2 == 0:
+            #    raise Exception("Invalid Markdown syntax")
 
             new_nodes: list[TextNode] = []
             for i in range(len(split_node)):
