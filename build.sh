@@ -1,1 +1,1 @@
-python3 src/main.py "/website-builder/"
+python3 src/main.py "/REPO_NAME/"
